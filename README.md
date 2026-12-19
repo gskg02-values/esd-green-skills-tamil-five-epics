@@ -3,12 +3,15 @@
 
 The Five Great Epics: Reawakened Ecological Canon for Planetary Survival
 
-An Open Digital Public Good Advancing UNESCO ESD 2027 & the ESD for 2030 Roadmap [1] (https://www.unesco.org/en/sustainable-development/education/2027-conference), [2] (https://www.unesco.org/en/articles/education-sustainable-development-roadmap)
+An Open Digital Public Good Advancing UNESCO ESD 2027 & the ESD for 2030 Roadmap 
 
 🌍 Global Context: Contributing to UNESCO ESD 2027 & Beyond
 
-In January 2027 (13–15 January 2027, Nairobi, Kenya), UNESCO and the Government of Kenya convene global educators, youth leaders, policymakers, and indigenous knowledge holders at the UNESCO ESD Conference ("Learning in action. Shaping our future") to review global progress from 2021–2026 and shape education beyond 2030. [1] (https://www.unesco.org/sites/default/files/medias/fichiers/2026/06/ESD-World-Conference-2027-cn-en.pdf), [2] (https://www.unesco.org/en/sustainable-development/education/2027-conference), [3] (https://www.unesco.org/en/articles/what-you-need-know-about-unesco-world-conference-education-sustainable-development-2027), [4] (https://www.iau-hesd.net/action/unesco-world-conference-education-sustainable-development-2027)
-Built as a free, zero-paywall Digital Public Good, this project responds directly to the conference’s core pillars: greening education, digital transformation of learning, social-emotional empathy, indigenous ecological wisdom, and youth empowerment. [1] (https://www.iau-hesd.net/action/unesco-world-conference-education-sustainable-development-2027), [2] (https://www.unesco.org/en/sustainable-development/education/2027-conference), [3] (https://www.unesco.org/sites/default/files/medias/fichiers/2026/06/ESD-World-Conference-2027-cn-en.pdf)
+In January 2027 (13–15 January 2027, Nairobi, Kenya), UNESCO and the Government of Kenya convene global educators, youth leaders, policymakers, and indigenous knowledge holders at the UNESCO ESD Conference ("Learning in action. Shaping our future") to review global progress from 2021–2026 and shape education beyond 2030.
+
+
+Built as a free, zero-paywall Digital Public Good, this project responds directly to the conference’s core pillars: greening education, digital transformation of learning, social-emotional empathy, indigenous ecological wisdom, and youth empowerment. 
+
 
 🌱 Vision & Mission
 
