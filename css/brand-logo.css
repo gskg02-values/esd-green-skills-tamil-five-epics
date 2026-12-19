@@ -1,0 +1,94 @@
+/* Standardized Clean Brand Logo (No Boxes) */
+.bs-logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  gap: 8px;
+  justify-self: start;
+}
+
+.bs-logo-img {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  background: transparent;
+  border: none;
+}
+
+.bs-logo-caption {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 3px;
+}
+
+.bs-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #f4f1ea;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.bs-subtitle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #e0b84c;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+/* Fading side rules matching the reference logo */
+.bs-subtitle::before,
+.bs-subtitle::after {
+  content: "";
+  display: inline-block;
+  width: 26px;
+  height: 1px;
+}
+
+.bs-subtitle::before {
+  background: linear-gradient(90deg, transparent, #e0b84c);
+}
+
+.bs-subtitle::after {
+  background: linear-gradient(90deg, #e0b84c, transparent);
+}
+
+@media (max-width: 720px) {
+  .bs-logo-img {
+    width: 58px;
+    height: 58px;
+  }
+
+  .bs-title {
+    font-size: 0.64rem;
+    letter-spacing: 0.1em;
+  }
+
+  .bs-subtitle {
+    font-size: 0.54rem;
+    letter-spacing: 0.12em;
+    gap: 6px;
+  }
+
+  .bs-subtitle::before,
+  .bs-subtitle::after {
+    width: 16px;
+  }
+}

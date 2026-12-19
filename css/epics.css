@@ -1,0 +1,900 @@
+/* =========================================
+   MAIN EPICS ARCHIVE & READER (css/epics.css)
+   Matches #595959 theme, sharp 90deg cards,
+   warm pastels & seafoam-mint hover glow
+   ========================================= */
+
+.epics-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* 1. Top Epic Selector Tabs */
+.epic-selector-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.epic-tab-btn {
+  background-color: #464646;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0;
+  color: var(--text-light);
+  padding: 12px 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 176px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.epic-tab-btn:hover {
+  border-color: var(--hover-glow-color);
+  box-shadow: 0 0 14px rgba(124, 232, 213, 0.45);
+  transform: translateY(-2px);
+}
+
+.epic-tab-btn.active {
+  background-color: #383838;
+  border-color: var(--hover-glow-color);
+  border-top: 3px solid var(--pastel-unique);
+  box-shadow: 0 0 18px rgba(124, 232, 213, 0.4);
+}
+
+.epic-tab-en {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--pastel-unique);
+}
+
+.epic-tab-ta {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.84rem;
+  color: var(--text-light);
+  margin-top: 3px;
+}
+
+.epic-tab-count {
+  margin-top: 6px;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--hover-glow-color);
+}
+
+/* 2. Active Epic Banner Header */
+.epic-header-banner {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-line);
+  border-left: 4px solid var(--pastel-unique);
+  padding: 22px 26px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.epic-header-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.65rem;
+  color: var(--pastel-unique);
+  letter-spacing: 0.05em;
+}
+
+.epic-header-title span {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 1.25rem;
+  color: var(--text-light);
+  margin-left: 10px;
+}
+
+.epic-header-tagline {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.epic-progress-pill {
+  background-color: #343434;
+  border: 1px solid rgba(124, 232, 213, 0.55);
+  padding: 8px 16px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--hover-glow-color);
+  white-space: nowrap;
+}
+
+/* 3. 10-Poem Roadmap Grid */
+.roadmap-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.roadmap-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--pastel-mission);
+}
+
+.roadmap-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.poem-roadmap-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.roadmap-card {
+  background-color: #464646;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
+  padding: 14px 14px 12px;
+  text-align: left;
+  color: var(--text-light);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.roadmap-card:hover {
+  border-color: var(--hover-glow-color);
+  box-shadow: 0 0 14px rgba(124, 232, 213, 0.45);
+  transform: translateY(-2px);
+}
+
+.roadmap-card.active {
+  background-color: #383838;
+  border-color: var(--hover-glow-color);
+  border-top: 3px solid var(--hover-glow-color);
+  box-shadow: 0 0 18px rgba(124, 232, 213, 0.45);
+}
+
+.roadmap-card.is-upcoming {
+  opacity: 0.8;
+  border-style: dashed;
+}
+
+.roadmap-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.roadmap-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--pastel-unique);
+}
+
+.status-badge {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 2px 6px;
+}
+
+.status-badge.ready {
+  background-color: rgba(124, 232, 213, 0.18);
+  border: 1px solid var(--hover-glow-color);
+  color: var(--hover-glow-color);
+}
+
+.status-badge.upcoming {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--text-muted);
+}
+
+.roadmap-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.94rem;
+  color: var(--text-light);
+  line-height: 1.3;
+}
+
+.roadmap-canto {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.roadmap-sdgs {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.sdg-chip {
+  font-size: 0.64rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  background-color: #333333;
+  border: 1px solid rgba(242, 226, 196, 0.35);
+  color: var(--pastel-unique);
+}
+
+/* 4. Poem Reader Stage */
+.poem-reader-stage {
+  background-color: var(--bg-panel);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-top: 3px solid var(--pastel-unique);
+  padding: 32px 34px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32);
+}
+
+.poem-stage-head {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.poem-kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--hover-glow-color);
+  margin-bottom: 6px;
+}
+
+.poem-main-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.75rem;
+  color: var(--pastel-unique);
+  line-height: 1.3;
+}
+
+.poem-main-title .ta-inline {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 1.32rem;
+  color: var(--text-light);
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.poem-meta-box {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.poem-meta-box strong {
+  color: var(--pastel-about);
+}
+
+/* Version Switcher Tabs: Canon vs. Student Study Version */
+.version-tabs-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.version-tab-btn {
+  background-color: #333333;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: var(--text-muted);
+  padding: 14px 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.version-tab-btn:hover {
+  border-color: var(--hover-glow-color);
+  color: var(--text-light);
+}
+
+.version-tab-btn.active {
+  background-color: #2c2c2c;
+  border-color: var(--hover-glow-color);
+  box-shadow: 0 0 16px rgba(124, 232, 213, 0.4);
+  color: var(--text-light);
+}
+
+.vtab-title {
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--pastel-unique);
+}
+
+.version-tab-btn.active .vtab-title {
+  color: var(--hover-glow-color);
+}
+
+.vtab-sub {
+  font-family: 'Noto Sans Tamil', 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* Canon Content Blocks */
+.canon-block {
+  margin-bottom: 24px;
+}
+
+.block-heading {
+  font-family: 'Montserrat', 'Noto Sans Tamil', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--pastel-about);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.classic-quote-box {
+  background-color: #353535;
+  border-left: 3px solid var(--pastel-unique);
+  padding: 18px 22px;
+  font-family: 'Noto Sans Tamil', serif;
+  font-size: 1.02rem;
+  line-height: 1.9;
+  color: var(--pastel-unique);
+  white-space: pre-line;
+}
+
+.bilingual-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.verse-card,
+.explain-card {
+  background-color: #383838;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 20px 22px;
+}
+
+.verse-card.ta-card,
+.explain-card.ta-card {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+.verse-body {
+  font-size: 0.98rem;
+  line-height: 1.9;
+  color: var(--text-light);
+  white-space: pre-line;
+}
+
+.explain-body {
+  font-size: 0.94rem;
+  line-height: 1.8;
+  color: var(--text-light);
+}
+
+/* Green Thinking Forest Accent Card */
+.green-thinking-box {
+  background-color: #21362b;
+  border: 1px solid rgba(124, 232, 213, 0.35);
+  border-left: 4px solid #7ce8d5;
+  padding: 22px 26px;
+  margin-bottom: 24px;
+}
+
+.green-thinking-title {
+  font-family: 'Montserrat', 'Noto Sans Tamil', sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #a8f0c6;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(168, 240, 198, 0.25);
+}
+
+.green-thinking-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.green-thinking-list li {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: #eef7f1;
+  padding-left: 16px;
+  position: relative;
+}
+
+.green-thinking-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--hover-glow-color);
+}
+
+.green-thinking-list strong {
+  color: var(--pastel-unique);
+}
+
+/* Distilled Axiom Plaque */
+.axiom-plaque {
+  background-color: #323232;
+  border: 1px solid rgba(242, 226, 196, 0.45);
+  padding: 22px 26px;
+  text-align: center;
+}
+
+.axiom-label {
+  display: block;
+  font-family: 'Montserrat', 'Noto Sans Tamil', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--pastel-mission);
+  margin-bottom: 10px;
+}
+
+.axiom-ta {
+  font-family: 'Noto Sans Tamil', serif;
+  font-size: 1.04rem;
+  color: var(--pastel-unique);
+  line-height: 1.75;
+}
+
+.axiom-en {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--text-light);
+  margin-top: 8px;
+}
+
+/* Dedicated Student Lightweight Study Tab */
+.study-banner {
+  background-color: #343c39;
+  border: 1px solid rgba(124, 232, 213, 0.35);
+  padding: 16px 20px;
+  margin-bottom: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.study-banner-text {
+  font-family: 'Montserrat', 'Noto Sans Tamil', sans-serif;
+  font-size: 0.88rem;
+  color: var(--pastel-mission);
+}
+
+.copy-study-btn {
+  background-color: #2b2b2b;
+  border: 1px solid var(--hover-glow-color);
+  color: var(--hover-glow-color);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.copy-study-btn:hover {
+  background-color: var(--hover-glow-color);
+  color: #1f1f1f;
+}
+
+.study-card {
+  background-color: #363636;
+  border: 1px solid rgba(242, 226, 196, 0.32);
+  border-top: 3px solid var(--pastel-mission);
+  padding: 26px 24px;
+}
+
+.study-verse {
+  font-size: 1.08rem;
+  line-height: 2.05;
+  color: var(--text-light);
+  white-space: pre-line;
+}
+
+.study-card.ta-card .study-verse {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  color: var(--pastel-unique);
+}
+
+/* Upcoming Room Card */
+.upcoming-room-box {
+  background-color: #383838;
+  border: 1px dashed rgba(255, 255, 255, 0.32);
+  padding: 36px 26px;
+  text-align: center;
+}
+
+.upcoming-room-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.45rem;
+  color: var(--pastel-unique);
+  margin-bottom: 8px;
+}
+
+.upcoming-room-box p {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  max-width: 640px;
+  margin: 0 auto 14px;
+}
+
+/* Prev / Next Poem Footer Bar */
+.poem-nav-footer {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.poem-nav-btn {
+  background-color: #323232;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: var(--text-light);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.poem-nav-btn:hover:not(:disabled) {
+  border-color: var(--hover-glow-color);
+  color: var(--hover-glow-color);
+  box-shadow: 0 0 12px rgba(124, 232, 213, 0.4);
+}
+
+.poem-nav-btn:disabled {
+  opacity: 0.38;
+  cursor: not-allowed;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .poem-roadmap-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .poem-reader-stage {
+    padding: 22px 18px;
+  }
+
+  .bilingual-split,
+  .version-tabs-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .poem-main-title {
+    font-size: 1.4rem;
+  }
+
+  .poem-main-title .ta-inline {
+    display: block;
+    margin-left: 0;
+    margin-top: 4px;
+    font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .poem-roadmap-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .epic-tab-btn {
+    min-width: 140px;
+    flex: 1 1 45%;
+  }
+}
+
+
+/* =========================================
+   EXTENDED EPIC BANNER + INTRO & SNAPSHOT TABS
+   ========================================= */
+.epic-header-banner {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  padding: 24px 28px;
+}
+
+.epic-header-top {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.epic-header-top > div:first-child {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.epic-header-top .epic-progress-pill {
+  flex-shrink: 0;
+}
+
+
+/* Two Tabs Below the Epic Title */
+.epic-overview-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.overview-tab-btn {
+  background-color: #363636;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 0;
+  color: var(--text-light);
+  padding: 10px 18px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease, background-color 0.25s ease;
+}
+
+.overview-tab-btn:hover {
+  border-color: var(--hover-glow-color);
+  color: var(--hover-glow-color);
+  box-shadow: 0 0 14px rgba(124, 232, 213, 0.45);
+}
+
+.overview-tab-btn.active {
+  background-color: #2b2b2b;
+  border-color: var(--hover-glow-color);
+  border-bottom: 3px solid var(--hover-glow-color);
+  color: var(--hover-glow-color);
+  box-shadow: 0 0 16px rgba(124, 232, 213, 0.4);
+}
+
+.overview-tab-arrow {
+  font-size: 0.68rem;
+  opacity: 0.85;
+}
+
+/* Expandable Overview Drawer Inside Extended Banner */
+.overview-drawer {
+  margin-top: 4px;
+  background-color: #383838;
+  border: 1px solid rgba(124, 232, 213, 0.45);
+  border-radius: 0;
+  padding: 26px 28px;
+  animation: fadeSlideIn 0.25s ease;
+}
+
+.overview-drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.overview-kicker-ta {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.92rem;
+  color: var(--hover-glow-color);
+  margin-bottom: 4px;
+}
+
+.overview-title-en {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.42rem;
+  color: var(--pastel-unique);
+  letter-spacing: 0.04em;
+}
+
+.overview-subtitle {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+.overview-section {
+  margin-bottom: 24px;
+}
+
+.overview-section:last-child {
+  margin-bottom: 0;
+}
+
+.overview-sec-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pastel-about);
+  margin-bottom: 12px;
+}
+
+.overview-prose p {
+  font-size: 0.94rem;
+  line-height: 1.78;
+  color: var(--text-light);
+}
+
+.overview-prose p + p {
+  margin-top: 12px;
+}
+
+.overview-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.overview-list li {
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: var(--text-light);
+  padding-left: 16px;
+  position: relative;
+}
+
+.overview-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--hover-glow-color);
+}
+
+.overview-list strong {
+  color: var(--pastel-unique);
+}
+
+/* 10-Poem Compact Summary Grid Inside Snapshot Tab */
+.snapshot-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 14px;
+  margin-top: 12px;
+}
+
+.snapshot-summary-item {
+  background-color: #2f2f2f;
+  border-left: 3px solid var(--pastel-mission);
+  padding: 9px 12px;
+  font-size: 0.84rem;
+  color: var(--text-light);
+  line-height: 1.45;
+}
+
+/* Before & After Table */
+.overview-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.overview-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background-color: #2f2f2f;
+}
+
+.overview-table th,
+.overview-table td {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.overview-table th {
+  background-color: #262626;
+  color: var(--pastel-unique);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.overview-table td:first-child {
+  font-weight: 700;
+  color: var(--pastel-about);
+  white-space: nowrap;
+}
+
+.overview-table td:last-child {
+  color: #e9f9f4;
+}
+
+/* Closing Manifesto Quote Plaque */
+.overview-quote-box {
+  background-color: #21362b;
+  border: 1px solid rgba(124, 232, 213, 0.35);
+  border-left: 4px solid var(--hover-glow-color);
+  padding: 20px 24px;
+  text-align: center;
+}
+
+.overview-quote-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.04rem;
+  color: var(--pastel-unique);
+  line-height: 1.7;
+}
+
+.overview-quote-signoff {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--pastel-mission);
+}
+
+@media (max-width: 780px) {
+  .epic-header-banner {
+    padding: 20px 18px;
+  }
+
+  .overview-drawer {
+    padding: 20px 16px;
+  }
+
+  .snapshot-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .overview-tab-btn {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+
+.epic-header-top {
+    flex-wrap: wrap;
+  }
+
+
+}
+
