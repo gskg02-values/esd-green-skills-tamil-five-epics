@@ -786,3 +786,110 @@ body {
   align-items: center;
   padding: 64px 20px 84px;
 }
+
+
+/* =========================================
+   1B. MAIN HERO TITLE & SUBTITLE BAND
+   ========================================= */
+.title-hero-section {
+  width: 100%;
+  background: linear-gradient(180deg, #4f4f4f 0%, #444444 100%);
+  border-bottom: 1px solid var(--border-line);
+  padding: 46px 24px 42px;
+  text-align: center;
+}
+
+.title-hero-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-main-headline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.hero-title-ta {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: clamp(1.3rem, 2.6vw, 2.05rem);
+  font-weight: 600;
+  color: var(--text-light);
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.hero-title-en {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.45rem, 3vw, 2.35rem);
+  font-weight: 700;
+  color: var(--pastel-unique);
+  line-height: 1.25;
+  letter-spacing: 0.05em;
+}
+
+.hero-title-divider {
+  width: 100%;
+  max-width: 260px;
+  height: 1px;
+  margin: 20px auto 18px;
+  background: linear-gradient(90deg, transparent, var(--hover-glow-color), transparent);
+}
+
+.hero-subtitle-en {
+  max-width: 860px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--text-light);
+  line-height: 1.65;
+}
+
+.hero-subtitle-ta {
+  max-width: 840px;
+  margin-top: 8px;
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.hero-punch-bar {
+  margin-top: 22px;
+  padding: 9px 22px;
+  background-color: #353535;
+  border: 1px solid rgba(124, 232, 213, 0.55);
+  border-radius: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--hover-glow-color);
+  line-height: 1.5;
+}
+
+@media (max-width: 780px) {
+  .title-hero-section {
+    padding: 32px 18px 30px;
+  }
+
+  .hero-subtitle-en {
+    font-size: 0.9rem;
+  }
+
+  .hero-subtitle-ta {
+    font-size: 0.82rem;
+  }
+
+  .hero-punch-bar {
+    font-size: 0.7rem;
+    letter-spacing: 0.11em;
+    padding: 8px 14px;
+  }
+}
